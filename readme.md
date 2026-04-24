@@ -9,7 +9,6 @@ AutoIEEE is a comprehensive web application that automates the process of extrac
 - **IEEE Formatting**: Automatically generate IEEE-compliant PDF papers with proper templates and styling
 - **Author Management**: Add and manage multiple authors with department, organization, and location information
 - **Image Preservation**: Automatically extract and embed images from source documents
-- **Plagiarism Detection**: Scan generated papers for plagiarism using EdenAI's detection engines
 - **AI Review**: Get detailed peer review feedback from Google Gemini AI covering formatting, content quality, and structure
 
 ### File Format Support
